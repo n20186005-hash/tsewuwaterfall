@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
+import TopicCluster from '../components/TopicCluster.astro';
 
 const siteUrl = Astro.site?.href?.replace(/\/$/, '');
 const placeId = '0x2dd614085869da41:0x4a94cc5f06772982';
@@ -137,7 +138,7 @@ const faqSchema = {
             <p class="mt-3 text-sm leading-6 text-black/55">Sesuaikan waktu dengan area yang diizinkan, cuaca, mobilitas dan perjalanan kembali; jangan menganggap jalur lembah terbuka.</p>
           </div>
         </div>
-        <p class="mt-5 text-xs leading-5 text-black/50">Maps diperiksa 19 Oktober 2026: 4,8/5 dari 9.921 ulasan. Penilaian pihak ketiga ini bukan penilaian dari panduan kami. Tarif, jam dan akses dapat berubah; konfirmasikan kondisi hari kunjungan.</p>
+        <p class="mt-5 text-xs leading-5 text-black/50">Maps diperiksa 19 Oktober 2026: 4,8/5 dari 9.969 ulasan. Penilaian pihak ketiga ini bukan penilaian dari panduan kami. Tarif, jam dan akses dapat berubah; konfirmasikan kondisi hari kunjungan.</p>
       </div>
     </section>
 
@@ -233,6 +234,8 @@ const faqSchema = {
       <div class="section-shell py-24 md:py-32"><p class="eyebrow text-[#1d5744]">Rencana lanjutan</p><h2 class="display mt-5 max-w-4xl text-5xl text-[#0b2820]">Sisakan ruang untuk kondisi di lapangan.</h2><div class="mt-12 grid gap-5 lg:grid-cols-3"><article class="rounded-[1.5rem] bg-[#0b2820] p-7 text-white"><h3 class="display text-3xl">Cakupan tujuan</h3><p class="mt-4 text-sm leading-7 text-white/65">Konfirmasikan titik tujuan dan batas tiket untuk setiap area. Kedekatan lokasi tidak berarti rute atau tiketnya sama.</p></article><article class="rounded-[1.5rem] bg-white p-7"><h3 class="display text-3xl text-[#0b2820]">Cuaca & jalur</h3><p class="mt-4 text-sm leading-7 text-black/65">Jangan menambah tujuan ketika kondisi memburuk atau petugas membatasi akses. Pilih rencana yang dapat diubah.</p></article><article class="rounded-[1.5rem] bg-[#bd6843] p-7 text-[#071a16]"><h3 class="display text-3xl">Perjalanan pulang</h3><p class="mt-4 text-sm leading-7">Sisakan waktu untuk kembali ke titik jemput dan sambungan yang sudah dikonfirmasi, tanpa durasi jalur yang dijamin.</p></article></div></div>
       <figure class="relative h-[520px] md:h-[650px]"><img src="/images/tumpak-sewu-jungle.webp" alt="Tumpak Sewu di tengah hutan hijau dan kabut lembah" class="absolute inset-0 h-full w-full object-cover" width="1800" height="1200" loading="lazy" /><div class="absolute inset-0 bg-gradient-to-t from-[#071a16]/70 to-transparent"></div><figcaption class="absolute bottom-6 left-6 rounded-full bg-black/45 px-3 py-1.5 text-[.65rem] text-white/80 backdrop-blur">Foto Tumpak Sewu · <a href="https://www.pexels.com/photo/tumpak-sewu-waterfall-in-lush-java-jungle-32402818/">Joni Agung / Pexels</a></figcaption></figure>
     </section>
+
+    <TopicCluster />
 
     <section id="peta" class="bg-[#071a16] py-24 text-white md:py-32">
       <div class="section-shell">

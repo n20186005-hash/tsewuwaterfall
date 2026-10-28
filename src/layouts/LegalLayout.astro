@@ -2,10 +2,10 @@
 import BaseLayout from './BaseLayout.astro';
 import Logo from '../components/Logo.astro';
 import { withSiteName } from '../data/site';
-interface Props { title: string; description: string; updated?: string; }
-const { title, description, updated = '21 Oktober 2026' } = Astro.props;
+interface Props { title: string; description: string; updated?: string; noindex?: boolean; }
+const { title, description, updated = '21 Oktober 2026', noindex = false } = Astro.props;
 ---
-<BaseLayout title={withSiteName(title)} description={description}>
+<BaseLayout title={withSiteName(title)} description={description} noindex={noindex}>
   <header class="border-b border-black/10 bg-[#f6f4ed]">
     <div class="section-shell flex flex-wrap items-center justify-between gap-3 py-5">
       <Logo />

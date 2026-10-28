@@ -11,7 +11,14 @@ export default defineConfig({
   site: SITE || undefined,
   output: 'static',
   // Sitemap aktif hanya bila SITE terisi (sekarang aktif).
-  integrations: SITE ? [sitemap()] : [],
+  // Halaman legal (privasi/cookie/syarat) di-noindex dan dikecualikan dari sitemap
+  // agar bobot indeks terkonsolidasi ke halaman panduan.
+  integrations: SITE
+    ? [sitemap({
+        filter: (page) =>
+          !/\/(kebijakan-privasi|pengaturan-cookie|syarat-layanan)\/?$/.test(page)
+      })]
+    : [],
   vite: {
     plugins: [tailwindcss()]
   }
