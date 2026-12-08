@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Logo from './Logo.astro';
+import { attractions, attractionMap } from '../data/attractions';
 import { withSiteName } from '../data/site';
 import { getTopic, type Topic } from '../data/topics';
 
@@ -8,6 +9,9 @@ interface Props {
   topic: Topic;
 }
 const { topic } = Astro.props;
+const attraction = attractions[topic.slug];
+const map = attraction && attractionMap(attraction);
+const photo = attraction?.photo;
 
 const siteUrl = Astro.site?.href?.replace(/\/$/, '');
 const pageUrl = `${siteUrl}/${topic.slug}/`;
@@ -41,7 +45,14 @@ const webPage = {
   description: topic.description,
   url: pageUrl,
   isPartOf: { '@type': 'WebSite', '@id': `${siteUrl}/#website` },
-  about: { '@type': 'TouristAttraction', '@id': `${siteUrl}/#tumpak-sewu` },
+  about: attraction ? {
+    '@type': 'TouristAttraction',
+    '@id': `${pageUrl}#attraction`,
+    name: attraction.name,
+    address: attraction.address,
+    hasMap: map,
+    ...((photo || attraction.officialPhoto) && { image: `${siteUrl}/images/sekitar/${topic.slug}.jpg` })
+  } : { '@type': 'TouristAttraction', '@id': `${siteUrl}/#tumpak-sewu` },
   breadcrumb: { '@id': breadcrumbId }
 };
 ---
@@ -59,15 +70,43 @@ const webPage = {
   <main>
     <section class="bg-[#0b2820] text-white">
       <div class="section-shell py-16 md:py-24">
-        <p class="eyebrow text-[#bde1dc]">Panduan topik</p>
+        <p class="eyebrow text-[#bde1dc]">{attraction ? 'Wisata sekitar' : 'Panduan topik'}</p>
         <h1 class="display mt-4 max-w-4xl text-4xl leading-[1.02] md:text-6xl">{topic.h1}</h1>
         <p class="mt-5 max-w-3xl text-base leading-8 text-white/72">{topic.lead}</p>
+        {map && <a href={map} class="focus-ring mt-5 inline-block text-[#bde1dc] underline">Lihat lokasi di Google Maps</a>}
         <p class="mt-5 text-sm text-white/55">Terakhir diperbarui: {topic.updated}</p>
       </div>
     </section>
 
     <article class="section-shell max-w-3xl py-14 md:py-20">
       <div class="space-y-12">
+        {attraction && (
+          <section>
+            <h2 class="display text-3xl text-[#0b2820] md:text-4xl">Informasi kunjungan</h2>
+            <dl class="mt-5 space-y-3 text-black/70">
+              <div><dt class="font-bold">Alamat</dt><dd>{attraction.address}</dd></div>
+              <div><dt class="font-bold">Jenis wisata</dt><dd>{attraction.kind}</dd></div>
+              {attraction.operator && <div><dt class="font-bold">Pengelola</dt><dd>{attraction.operator}</dd></div>}
+              {attraction.contact && <div><dt class="font-bold">Narahubung</dt><dd>{attraction.contact}</dd></div>}
+              {attraction.hours && <div><dt class="font-bold">Jam buka</dt><dd>{attraction.hours}</dd></div>}
+              {attraction.price && <div><dt class="font-bold">Tiket masuk</dt><dd>{attraction.price}</dd></div>}
+              <div><dt class="font-bold">Cara menuju lokasi</dt><dd>{attraction.access}</dd></div>
+            </dl>
+            <p class="mt-4"><a href={attraction.source} class="underline">Informasi dari instansi terkait</a></p>
+            <p class="mt-2"><a href={map} class="underline">Lokasi dan ulasan di Google Maps</a></p>
+            {(photo || attraction.officialPhoto) && (
+              <figure class="mt-6">
+                <img class="max-h-[32rem] max-w-full rounded-2xl object-contain" src={`/images/sekitar/${topic.slug}.jpg`} alt={attraction.name} loading="lazy" />
+                <figcaption class="mt-2 text-sm text-black/70">
+                  {photo ? <>
+                  <a class="underline" href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(photo[0])}`}>Foto {attraction.name} oleh {photo[1]}</a>
+                  {' · '}<a class="underline" href={photo[2]}>Lisensi</a>
+                  </> : <a class="underline" href={attraction.source}>Foto dari SISParnas</a>}
+                </figcaption>
+              </figure>
+            )}
+          </section>
+        )}
         {topic.sections.map((section) => (
           <section>
             <h2 class="display text-3xl text-[#0b2820] md:text-4xl">{section.heading}</h2>

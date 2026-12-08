@@ -1,3 +1,5 @@
+import { newAttractionTopics } from './attractions';
+
 // Registry panduan topik Tumpak Sewu — pola data-driven serupa kerisjambi.com / monastower.com.
 // Satu-satunya sumber isi untuk halaman topik (/<slug>/). Semua konten netral, tanpa
 // merek dagang, tanpa harga/ nama toko/ jadwal yang diada-adakan, dan menyertakan
@@ -58,6 +60,7 @@ export const TOPIC_GROUP_LABELS: Record<TopicGroup, string> = {
 };
 
 export const TOPICS: Topic[] = [
+  ...newAttractionTopics,
   // ---------- A. Akses & Rute ----------
   {
     slug: 'perbedaan-pintu-lumajang-malang',
