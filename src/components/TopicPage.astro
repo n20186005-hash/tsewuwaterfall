@@ -92,7 +92,8 @@ const webPage = {
               {attraction.price && <div><dt class="font-bold">Tiket masuk</dt><dd>{attraction.price}</dd></div>}
               <div><dt class="font-bold">Cara menuju lokasi</dt><dd>{attraction.access}</dd></div>
             </dl>
-            <p class="mt-4"><a href={attraction.source} class="underline">Informasi dari instansi terkait</a></p>
+            <p class="mt-4"><a href={attraction.source} class="underline">Sumber informasi lokasi</a></p>
+            {attraction.visitorSource && <p class="mt-2"><a href={attraction.visitorSource} class="underline">Sumber jam buka dan tiket</a></p>}
             <p class="mt-2"><a href={map} class="underline">Lokasi dan ulasan di Google Maps</a></p>
             {(photo || attraction.officialPhoto || attraction.photoCredit) && (
               <figure class="mt-6">

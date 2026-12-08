@@ -1,3 +1,4 @@
+import { regionalAttractions, regionalAttractionTopics } from './lumajang-region';
 import { moreAttractions, moreAttractionTopics } from './east-lumajang';
 import type { Topic } from './topics';
 
@@ -16,6 +17,7 @@ interface Attraction {
   hours?: string;
   price?: string;
   officialPhoto?: boolean;
+  visitorSource?: string;
   photoCredit?: string;
   map?: string;
   photo?: [file: string, author: string, license: string];
@@ -23,6 +25,7 @@ interface Attraction {
 
 export const attractions: Record<string, Attraction> = {
   ...moreAttractions,
+  ...regionalAttractions,
   'goa-tetes': {
     name: 'Goa Tetes', address: 'Sidomulyo, Pronojiwo, Lumajang', kind: 'Gua dan aliran air',
     source: 'https://sisparnas.kemenpar.go.id/p/59220',
@@ -68,6 +71,7 @@ export function attractionMap(attraction: Attraction) {
 
 export const newAttractionTopics: Topic[] = [
   ...moreAttractionTopics,
+  ...regionalAttractionTopics,
   {
     slug: 'kabut-pelangi', group: 'sekitar',
     title: 'Air Terjun Kabut Pelangi: Akses, Jam Buka dan Tiket',
