@@ -51,7 +51,7 @@ const webPage = {
     name: attraction.name,
     address: attraction.address,
     hasMap: map,
-    ...((photo || attraction.officialPhoto) && { image: `${siteUrl}/images/sekitar/${topic.slug}.jpg` })
+    ...((photo || attraction.officialPhoto || attraction.photoCredit) && { image: `${siteUrl}/images/sekitar/${topic.slug}.jpg` })
   } : { '@type': 'TouristAttraction', '@id': `${siteUrl}/#tumpak-sewu` },
   breadcrumb: { '@id': breadcrumbId }
 };
@@ -94,14 +94,14 @@ const webPage = {
             </dl>
             <p class="mt-4"><a href={attraction.source} class="underline">Informasi dari instansi terkait</a></p>
             <p class="mt-2"><a href={map} class="underline">Lokasi dan ulasan di Google Maps</a></p>
-            {(photo || attraction.officialPhoto) && (
+            {(photo || attraction.officialPhoto || attraction.photoCredit) && (
               <figure class="mt-6">
                 <img class="max-h-[32rem] max-w-full rounded-2xl object-contain" src={`/images/sekitar/${topic.slug}.jpg`} alt={attraction.name} loading="lazy" />
                 <figcaption class="mt-2 text-sm text-black/70">
                   {photo ? <>
                   <a class="underline" href={`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(photo[0])}`}>Foto {attraction.name} oleh {photo[1]}</a>
                   {' · '}<a class="underline" href={photo[2]}>Lisensi</a>
-                  </> : <a class="underline" href={attraction.source}>Foto dari SISParnas</a>}
+                  </> : <a class="underline" href={attraction.source}>Foto: {attraction.photoCredit ?? 'SISParnas'}</a>}
                 </figcaption>
               </figure>
             )}

@@ -1,3 +1,4 @@
+import { moreAttractions, moreAttractionTopics } from './east-lumajang';
 import type { Topic } from './topics';
 
 const brochure = 'https://lumajangkab.go.id/uploads/layanan/disparbud/brosur_pesona_wisata_lumajang-compress0.pdf#page=2';
@@ -15,10 +16,13 @@ interface Attraction {
   hours?: string;
   price?: string;
   officialPhoto?: boolean;
+  photoCredit?: string;
+  map?: string;
   photo?: [file: string, author: string, license: string];
 }
 
 export const attractions: Record<string, Attraction> = {
+  ...moreAttractions,
   'goa-tetes': {
     name: 'Goa Tetes', address: 'Sidomulyo, Pronojiwo, Lumajang', kind: 'Gua dan aliran air',
     source: 'https://sisparnas.kemenpar.go.id/p/59220',
@@ -58,11 +62,12 @@ export const attractions: Record<string, Attraction> = {
 };
 
 export function attractionMap(attraction: Attraction) {
-  return 'https://www.google.com/maps/search/?api=1&query=' +
+  return attraction.map ?? 'https://www.google.com/maps/search/?api=1&query=' +
     encodeURIComponent(`${attraction.name}, ${attraction.address}, Jawa Timur`);
 }
 
 export const newAttractionTopics: Topic[] = [
+  ...moreAttractionTopics,
   {
     slug: 'kabut-pelangi', group: 'sekitar',
     title: 'Air Terjun Kabut Pelangi: Akses, Jam Buka dan Tiket',
