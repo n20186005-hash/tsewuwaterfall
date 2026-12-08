@@ -1,0 +1,41 @@
+interface AttractionReview {
+  score: number;
+  count: number;
+  url: string;
+}
+
+export const mapsReviewDate = '2026-12-08';
+export const mapsReviewDateLabel = '8 Desember 2026';
+
+export const mapsReviews: Partial<Record<string, AttractionReview>> = {
+  "goa-tetes": { score: 4.7, count: 1158, url: "https://www.google.com/maps/place/Tetes+Cave+and+Waterfall/@-8.2330211,112.9185373,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd614082782e279:0xc790d5cb734b35f1!8m2!3d-8.2330211!4d112.9185373!16s%2Fg%2F11c0pyq2k3!5m1!1e2" },
+  "kapas-biru": { score: 4.7, count: 1405, url: "https://www.google.com/maps/place/Kapas+Biru+Waterfall/@-8.2248017,112.9362539,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd614708a8a9a37:0xe43ba62d46777f16!8m2!3d-8.2248017!4d112.9362539!16s%2Fg%2F11g722mtzd!5m1!1e2" },
+  "kabut-pelangi": { score: 4.8, count: 573, url: "https://www.google.com/maps/place/Kabut+Pelangi+Waterfalls/@-8.2392863,112.9333924,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd6138ce36c62d7:0x211d81613a4dfbf!8m2!3d-8.2392863!4d112.9333924!16s%2Fg%2F11f00nywkf!5m1!1e2" },
+  "ranu-regulo": { score: 4.7, count: 1990, url: "https://www.google.com/maps/place/Ranu+Regulo/@-8.0134083,112.9505856,1190m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd6396822db99db:0xab6505fcf0923eaa!8m2!3d-8.0134083!4d112.9505856!16s%2Fg%2F11b6gf3w8_!5m1!1e2" },
+  "ranu-kumbolo": { score: 4.8, count: 1166, url: "https://www.google.com/maps/place/Ranu+Kumbolo/@-8.0491835,112.9209376,1190m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd63943aafc7f71:0xdfe7abf595cdf6bd!8m2!3d-8.0495566!4d112.9207849!16s%2Fm%2F0ql3j2d!5m1!1e2" },
+  "ranu-darungan": { score: 5, count: 9, url: "https://www.google.com/maps/place/Ranu+Darungan/@-8.1790155,112.8785759,12.42z/data=!4m7!3m6!1s0x2dd615a0329e2f71:0x2feb0994de273301!8m2!3d-8.191393!4d112.9265262!15sCg1SQU5VIERBUlVOR0FOkgEEcGFya-ABAA!16s%2Fg%2F11s63fxm_w!5m1!1e1" },
+  "gunung-wayang": { score: 4.7, count: 42, url: "https://www.google.com/maps/place/Gunung+Wayang+Sumberwuluh+Lumajang/@-8.1603711,113.0614694,12.04z/data=!4m6!3m5!1s0x2dd66b52b9cdd8b1:0x7c6695ee97c4171!8m2!3d-8.1610347!4d113.0223669!16s%2Fg%2F11fl9b0q3n" },
+  "pura-mandara-giri": { score: 4.7, count: 2113, url: "https://www.google.com/maps/place/Mandhara+Giri+Semeru+Agung+Temple+Lumajang/@-8.0911711,113.0883456,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd6417a54a69f17:0xf34f010a8c8d1817!8m2!3d-8.0911711!4d113.0883456!16s%2Fg%2F12qf7bj1r!5m1!1e1" },
+  "sumber-telu": { score: 4.6, count: 223, url: "https://www.google.com/maps/place/Wisata+Sumber+Telu,+pronojiwo,indonesia/@-8.2199133,112.9381396,9512m/data=!3m1!1e3!4m6!3m5!1s0x2dd614702e644cdd:0x1ec1faee4b4def07!8m2!3d-8.2205909!4d112.9385905!16s%2Fg%2F11fy1kvspr!5m1!1e1" },
+  "tirtosari-view": { score: 4.5, count: 1240, url: "https://www.google.com/maps/place/Pemandian+Tirto+Sari/@-8.1285619,113.0390647,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd6402581a33f6f:0x6a40c8dcadd22f80!8m2!3d-8.1285619!4d113.0390647!16s%2Fg%2F11b6s_xh3_!5m1!1e1" },
+  "tirtowono": { score: 4, count: 162, url: "https://www.google.com/maps/place/Pemandian+Tirtowono/@-8.2037683,113.1032756,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd6695bf38d8f75:0xf0c7d71febece4e4!8m2!3d-8.2037683!4d113.1032756!16s%2Fg%2F11g69xcjvk!5m1!1e1" },
+  "air-terjun-manggisan": { score: 4.2, count: 75, url: "https://www.google.com/maps/place/Air+Terjun+Manggisan/@-8.0529132,113.0862384,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd646adc3ca1aa7:0x7c31265ff92dfed9!8m2!3d-8.0529132!4d113.0862384!16s%2Fg%2F11b6t7hr4b!5m1!1e1" },
+  "ranu-pane": { score: 4.6, count: 932, url: "https://www.google.com/maps/place/Ranu+Pani/@-8.013489,112.9452816,595m/data=!3m1!1e3!4m6!3m5!1s0x2dd639b1962b0a9d:0xde0fa53448ae9c9b!8m2!3d-8.0127778!4d112.9461111!16s%2Fg%2F1216x1g5!5m1!1e1" },
+  "puncak-b29-argosari": { score: 4.7, count: 3768, url: "https://www.google.com/maps/place/Puncak+B29/@-7.9619881,112.9725274,14.21z/data=!4m6!3m5!1s0x2dd647e555555555:0x5cf5334088ce710e!8m2!3d-7.9592318!4d112.9948334!16s%2Fg%2F11clycqvj3" },
+  "pemandian-selokambang": { score: 4.4, count: 2713, url: "https://www.google.com/maps/place/Selokambang+Natural+Pool+and+Lake/@-8.1412742,113.1739833,1189m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd64280dbe9bdc3:0xea824b7ba626bafc!8m2!3d-8.1412742!4d113.1739833!16s%2Fg%2F11b7crk0zf!5m1!1e1" },
+  "kawasan-situs-biting": { score: 4.5, count: 14, url: "https://www.google.com/maps/place/Benteng+Kuno+Biting/@-8.0782096,113.2292303,1189m/data=!3m1!1e3!4m6!3m5!1s0x2dd65d0665fa2f55:0xf34890d5357a09c6!8m2!3d-8.0782099!4d113.2318334!16s%2Fg%2F11q868m_f_!5m1!1e1" },
+  "candi-gedung-putri": { score: 4.5, count: 26, url: "https://www.google.com/maps/place/Situs+Candipuro/@-8.1731067,113.0515517,9513m/data=!3m1!1e3!4m6!3m5!1s0x2dd66a36cb3f0a85:0x3fa8b68ed21f8a50!8m2!3d-8.1731057!4d113.0785558!16s%2Fg%2F11bwqq7lrf!5m1!1e1" },
+  "alun-alun-lumajang": { score: 4.6, count: 15389, url: "https://www.google.com/maps/place/Alun+-+Alun+Lumajang/@-8.135172,113.2218143,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd667c815555555:0x5aec0923509a05f3!8m2!3d-8.135172!4d113.2243892!16s%2Fg%2F1hm6c7wz9" },
+  "tumpak-selo": { score: 4.5, count: 994, url: "https://www.google.com/maps/place/Tumpak+Selo/@-8.1413597,113.1767966,9514m/data=!3m1!1e3!4m6!3m5!1s0x2dd6698df7b9e667:0x65b214e4d46e7fef!8m2!3d-8.1401251!4d113.1776281!16s%2Fg%2F11rcv6lfjd!5m1!1e1" },
+  "museum-daerah-lumajang": { score: 4.6, count: 81, url: "https://www.google.com/maps/place/Museum+Daerah+Kabupaten+Lumajang/@-8.0753761,113.1150879,12z/data=!4m7!3m6!1s0x2dd65cf6f7ab9951:0x502fbf86d8227fb5!8m2!3d-8.0753728!4d113.2363448!15sCg1NdXNldW0gZGFlcmFoWg8iDW11c2V1bSBkYWVyYWiSARRsb2NhbF9oaXN0b3J5X211c2V1bZoBJENoZERTVWhOTUc5blMwVkpRMEZuU1VSNU1uSkRTbTUzUlJBQuABAA!16s%2Fg%2F11c1v_zwst" },
+  "pantai-dampar": { score: 4.3, count: 775, url: "https://www.google.com/maps/place/Pantai+Dampar/@-8.2894664,113.0726872,4755m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd66d931e395215:0x57a15edeaf93eb25!8m2!3d-8.2894666!4d113.0726872!16s%2Fg%2F11c6wshsdy!5m1!1e1" },
+  "pantai-watu-pecak": { score: 4.4, count: 2396, url: "https://www.google.com/maps/place/Watu+Pecak+Beach/@-8.2860668,113.1404216,4755m/data=!3m1!1e3!4m6!3m5!1s0x2dd66fcd1ae79b8f:0xeb11a019351085d4!8m2!3d-8.2856868!4d113.1462923!16s%2Fg%2F11c54cgcq5!5m1!1e1" },
+  "pantai-bambang": { score: 4.1, count: 670, url: "https://www.google.com/maps/place/Bambang+Beach/@-8.2869064,113.0690563,9510m/data=!3m1!1e3!4m6!3m5!1s0x2dd66e5eaaaaaaab:0xd7fa90678b0cd568!8m2!3d-8.290683!4d113.1108721!16s%2Fg%2F1pzwfct77!5m1!1e1" },
+  "pantai-wotgalih": { score: 4.4, count: 644, url: "https://www.google.com/maps/place/Pantai+Mbah+Drajid+Wotgalih/@-8.2924272,113.2731298,4755m/data=!3m1!1e3!4m6!3m5!1s0x2dd67b4d89a4f66b:0x445be4663a32b9b9!8m2!3d-8.2943133!4d113.2747571!16s%2Fg%2F11c2jb6p16!5m1!1e1" },
+  "ranu-bedali": { score: 4.5, count: 144, url: "https://www.google.com/maps/place/Ranu+Bedali/@-7.9508332,113.2711111,4759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd650bbc6d138d5:0x3e8fc7ebb3b8d944!8m2!3d-7.9508333!4d113.2711111!16s%2Fg%2F11b66dfvhy!5m1!1e1" },
+  "ranu-klakah": { score: 4.3, count: 219, url: "https://www.google.com/maps/place/Ranu+Klakah/@-7.9858331,113.2716667,4759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd65a3d84d3917b:0x2ebce7537a9a50f4!8m2!3d-7.9858333!4d113.2716667!16s%2Fg%2F121pk3xh!5m1!1e1" },
+  "ranu-pakis": { score: 4.3, count: 71, url: "https://www.google.com/maps/place/Ranu+Pakis/@-7.9977777,113.2694444,4759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd65a30d4664e01:0x46ad9fc535fee3fa!8m2!3d-7.9977778!4d113.2694444!16s%2Fg%2F11b_03z64t!5m1!1e1" },
+  "bumi-perkemahan-glagah-arum": { score: 4.6, count: 773, url: "https://www.google.com/maps/place/Bumi+Perkemahan+Glagah+Arum/@-8.0226313,112.9748204,38067m/data=!3m1!1e3!4m9!3m8!1s0x2dd647ca9c591a3f:0xf803c9fb3a102e1b!5m2!4m1!1i2!8m2!3d-8.0476492!4d113.0614752!16s%2Fg%2F11spzq_cgf!5m1!1e1" },
+  "air-terjun-watu-lapis": { score: 4.7, count: 21, url: "https://www.google.com/maps/place/Air+Terjun+Watu+Lapis/@-8.075871,113.0217683,38062m/data=!3m1!1e3!4m6!3m5!1s0x2dd64117040a276b:0x6a3d1a1d2c32dfab!8m2!3d-8.0858198!4d113.0309838!16s%2Fg%2F11pz1b1fm3!5m1!1e1" },
+  "hutan-bambu-sumbermujur": { score: 4.4, count: 1936, url: "https://www.google.com/maps?q=V277+VH9+Hutan+Bambu+Lumajang,+Jl.+Kalpataru,+Umbulrejo,+Sumbermujur,+Kec.+Candipuro,+Kabupaten+Lumajang,+Jawa+Timur+67373&ftid=0x2dd64003ffffffff:0xde70036aeab7e590" },
+};

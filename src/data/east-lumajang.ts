@@ -30,7 +30,7 @@ export const moreAttractions = {
     name: 'Coban Sriti', kind: 'Air terjun',
     address: 'Dusun Jogokereng, Tamanayu, Pronojiwo, Lumajang',
     source: 'https://visitlumajang.com/pesona-air-terjun-coban-sriti-yang-memukau-di-lumajang/5276',
-    map: 'https://maps.app.goo.gl/VzTPuuUoH3tPETaV7',
+    map: 'https://www.google.com/maps/search/?api=1&query=Jogokereng%2C%20Tamanayu%2C%20Pronojiwo%2C%20Lumajang',
     photoCredit: 'Istimewa / Visit Lumajang',
     access: 'Dari arah Malang, belok kanan selepas Jembatan Pronojiwo dan ikuti papan Coban Sriti menuju Jogokereng. Dari parkir, tanyakan jalur pejalan kaki yang dibuka.',
     hours: '05.30–15.00 WIB menurut Visit Lumajang. Tanyakan jam masuk terakhir di loket.',
