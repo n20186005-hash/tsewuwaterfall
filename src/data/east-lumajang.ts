@@ -1,6 +1,31 @@
 import type { Topic } from './topics';
 
 export const moreAttractions = {
+  'ranu-darungan': {
+    name: 'Ranu Darungan', kind: 'Danau hutan dan kawasan konservasi',
+    address: 'Dusun Darungan, Pronojiwo, Lumajang',
+    source: 'https://visitlumajang.com/ranu-darungan-permata-tersembunyi-di-kaki-gunung-semeru/4692',
+    map: 'https://maps.app.goo.gl/426BpNpnKXuZtqRW6',
+    photoCredit: 'elysabethangeliaglory / Visit Lumajang',
+    operator: 'Balai Besar Taman Nasional Bromo Tengger Semeru',
+    access: 'Dari jalan utama Pronojiwo, menuju Dusun Darungan. Sebelum berangkat, tanyakan kepada petugas taman nasional titik awal jalur yang dibuka dan prosedur masuk.'
+  },
+  'gunung-wayang': {
+    name: 'Gunung Wayang', kind: 'Bukit panorama',
+    address: 'Kajarkuning, Sumberwuluh, Candipuro, Lumajang',
+    source: 'https://www.visitlumajang.com/hiking-gunung-wayang-lumajang-serunya-jalan-kaki-sambil-mengintip-keindahan-semeru/1812/0',
+    map: 'https://maps.app.goo.gl/3BGGFccz2FHcuhVJ6',
+    photoCredit: 'Visit Lumajang/dna',
+    access: 'Dari Sumberwuluh, ikuti jalan menuju Gunung Sawur. Pintu jalur Gunung Wayang berada di samping menara sebelum puncak Sawur.'
+  },
+  'pura-mandara-giri': {
+    name: 'Pura Mandara Giri Semeru Agung', kind: 'Pura Hindu',
+    address: 'Jl. Serma Dohir, Sumberagung, Senduro, Lumajang',
+    source: 'https://visitlumajang.com/pura-mandhara-giri-semeru-agung-kebanggaan-spiritual-lumajang/5264',
+    map: 'https://maps.app.goo.gl/LhEjcCZ8qiLXaE8G9',
+    photoCredit: 'Visit Lumajang',
+    access: 'Dari pusat Senduro, arahkan kendaraan ke Jalan Serma Dohir di Sumberagung. Mulai di gerbang utama dan tanyakan batas area yang dapat dikunjungi.'
+  },
   'coban-sriti': {
     name: 'Coban Sriti', kind: 'Air terjun',
     address: 'Dusun Jogokereng, Tamanayu, Pronojiwo, Lumajang',
@@ -47,6 +72,33 @@ export const moreAttractions = {
 };
 
 const details = {
+  'ranu-darungan': {
+    lead: 'Ranu Darungan, atau Linggo Rekisi, adalah danau berhutan di Pronojiwo yang menjadi tujuan pengamatan burung dan anggrek.',
+    visit: 'Siapkan teropong dan pilih kunjungan dengan izin pengelola. Orchidarium yang diresmikan pada 2022 mendukung konservasi dan penelitian anggrek di kawasan ini.',
+    route: 'Mulai di Dusun Darungan. Ikuti jalur yang ditunjukkan petugas menuju titik pengamatan dan tepi danau, lalu kembali lewat jalur yang dibuka.',
+    photo: 'Gunakan titik pengamatan yang disediakan untuk memotret burung tanpa mendekat. Dari jalur tepi danau, bingkai permukaan air dengan lereng berhutan.',
+    question: 'Apa yang dapat diamati di Orchidarium?',
+    answer: 'Orchidarium digunakan untuk budidaya dan penelitian anggrek. Tanyakan kepada petugas bagian yang dapat dilihat pengunjung.',
+    related: ['sumber-telu', 'ranu-regulo', 'obyek-dekat']
+  },
+  'gunung-wayang': {
+    lead: 'Gunung Wayang di Candipuro menawarkan pandangan ke Semeru dari bukit yang dicapai dengan berjalan kaki dari pintu dekat Gunung Sawur.',
+    visit: 'Pilih waktu saat langit cerah. Visit Lumajang memperkirakan jalan kaki ke puncak sekitar 20 menit. Siapkan air, alas kaki yang mencengkeram dan waktu turun sebelum gelap.',
+    route: 'Cari pintu Gunung Wayang di samping menara, tanyakan kondisi jalur di loket, lalu ikuti jalur perbukitan menuju titik pandang.',
+    photo: 'Dari titik pandang, masukkan punggung bukit ke bagian depan foto dan arahkan kamera ke Semeru ketika awan menipis.',
+    question: 'Apakah jalur dimulai di pos pengamatan Semeru?',
+    answer: 'Patokan jalannya Gunung Sawur. Awal jalur Gunung Wayang berada di samping menara sebelum puncak Sawur.',
+    related: ['tirtosari-view', 'tirtowono', 'obyek-dekat']
+  },
+  'pura-mandara-giri': {
+    lead: 'Pura Mandara Giri Semeru Agung adalah tempat ibadah Hindu di Senduro. Gerbang bata merah dan susunan pelatarannya memperlihatkan pertemuan unsur arsitektur Jawa dan Bali.',
+    visit: 'Kenakan pakaian sopan dan hormati arahan petugas. Saat piodalan atau upacara lain, kosongkan jalur prosesi dan tanyakan apakah kunjungan umum diizinkan.',
+    route: 'Amati gerbang Candi Waringin Lawang dari halaman depan. Jika diizinkan, lanjutkan ke madya mandala; akses ke utama mandala mengikuti aturan pura.',
+    photo: 'Foto gerbang dari pelataran luar untuk menangkap susunan bata. Minta izin sebelum memotret umat atau kegiatan ritual.',
+    question: 'Mengapa pura ini penting bagi umat Hindu?',
+    answer: 'Pura ini menjadi tempat ibadah bersama bagi umat dari Jawa dan Bali, termasuk pada upacara piodalan dan rangkaian ritual besar.',
+    related: ['air-terjun-manggisan', 'ranu-regulo', 'obyek-dekat']
+  },
   'coban-sriti': {
     lead: 'Coban Sriti dikenal juga sebagai Coban Wolu. Dari jalur di Jogokereng, lihat dua aliran air yang jatuh di dinding tebing berhutan.',
     visit: 'Mulai di akses Tamanayu. Peta wisata Lumajang juga mencantumkan Panorama Coban Sriti di Kalibening. Jika tujuan Anda jalur Coban Sriti di Jogokereng, pilih pin Tamanayu.',
