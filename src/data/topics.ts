@@ -793,7 +793,7 @@ export const TOPICS: Topic[] = [
           'Bawa uang tunai; jangan mengandalkan nontunai di semua titik.'
         ],
         callout:
-          'Panduan ini netral dan nirlaba. Tidak ada daftar sponsor atau rekomendasi berbayar.'
+          'Panduan ini independen. Tidak ada daftar sponsor atau rekomendasi berbayar.'
       }
     ],
     faqs: [
