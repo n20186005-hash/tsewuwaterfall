@@ -1,0 +1,107 @@
+---
+const routes = [
+  {
+    id:'A', name:'Sejarah kota', color:'#873925', points:[[245,165],[205,187],[205,248]],
+    plan:'4–5 jam dari Alun-Alun dan kembali. Untuk pencinta sejarah, lihat prasasti sebelum menelusuri jejak benteng. Pastikan jam kunjung museum dan ketersediaan pendamping Biting sebelum berangkat.',
+    stops:[
+      ['museum-daerah-lumajang','Museum Daerah','Pagi · mobil 20–35 menit ke Wonorejo · tinggal 60–75 menit. Tanyakan tiket dan izin foto koleksi wayang krucil.'],
+      ['kawasan-situs-biting','Situs Biting','Menjelang siang · mobil 10–20 menit ke Kutorenon · 45–60 menit. Minta warga menunjukkan bagian yang boleh dilihat dan sepakati biaya pendamping. Hindari gundukan rapuh.'],
+      ['alun-alun-lumajang','Alun-Alun Lumajang','Siang · mobil 20–35 menit ke pusat kota · 45–60 menit untuk makan dan jalan santai. Cek pengalihan lalu lintas saat acara dan tarif parkir.']
+    ]
+  },
+  {
+    id:'B', name:'Ekologi Pronojiwo', color:'#146040', points:[[21,389],[43,433],[79,382]],
+    plan:'4–6 jam dari Sidomulyo dan kembali. Amati perbedaan tirai air di tebing dan pancuran mata air di kebun. Minta pengelola desa mengecek kedua akses sebelum menyewa kendaraan.',
+    stops:[
+      ['desa-sidomulyo','Desa Sidomulyo','Pagi · mulai di area penerimaan desa · 20–30 menit. Cek biaya parkir dan kebutuhan pemandu. Tentukan titik temu sebelum berjalan.'],
+      ['panorama-vs-lembah','Panorama atas Tumpak Sewu','Pagi · jalan kaki 10–20 menit sesuai pintu yang dibuka · 30–45 menit. Konfirmasi tiket panorama. Tetap di balik pagar dan kembali lewat jalur atas, sisakan 20 menit.'],
+      ['sumber-telu','Sumber Telu','Menjelang siang · mobil 20–40 menit ke Mulyoarjo lalu jalan 10–15 menit melalui kebun salak · 30–45 menit. Tanyakan retribusi dan izin lewat. Amati tiga pancuran dari jalur kering. Luangkan satu jam untuk kembali ke desa.']
+    ]
+  },
+  {
+    id:'C', name:'Tiga danau utara', color:'#145782', points:[[227,119],[244,73],[242,24]],
+    plan:'6–8 jam pulang pergi dari kota Lumajang. Untuk fotografer, pilih pantulan danau di pagi hari. Pantai selatan terlalu jauh untuk disambung dari sini. Pesan mobil yang bersedia menunggu hingga Bedali dan bawa bekal.',
+    stops:[
+      ['ranu-pakis','Ranu Pakis','Pagi · mobil 45–75 menit ke Ranupakis · 35–50 menit. Tanyakan parkir dan akses pandang atas untuk memotret lengkung tepian.'],
+      ['ranu-klakah','Ranu Klakah','Pagi menjelang siang · mobil 15–30 menit ke Tegalrandu · 45–60 menit. Cek tiket kawasan. Cari bingkai Gunung Lemongan dari tepian umum tanpa menghalangi warga.'],
+      ['ranu-bedali','Ranu Bedali','Siang · mobil 20–40 menit ke Ranuyoso · 30–45 menit. Konfirmasi tarif dan batas area pandang. Tetap di atas kawah. Sisakan 60–90 menit ke kota.']
+    ]
+  },
+  {
+    id:'D', name:'Bersama anak', color:'#72418d', points:[[245,252],[171,299],[129,294]],
+    plan:'4–5 jam dari pusat Lumajang dan kembali. Untuk keluarga yang perlu banyak jeda, pilih satu tempat bermain air. Tanyakan kedalaman kolam dan ruang ganti sebelum membeli tiket. Satu orang dewasa harus terus mengawasi dari jarak jangkau.',
+    stops:[
+      ['alun-alun-lumajang','Alun-Alun Lumajang','Pagi · mulai di pusat kota · jalan santai 30–45 menit. Cari tempat teduh dan cek apakah ada acara yang membatasi akses.'],
+      ['tumpak-selo','Tumpak Selo','Pagi · mobil 20–35 menit ke Petahunan · 30–45 menit. Amati aliran dari area kering. Tanyakan biaya masuk terpisah dari sewa ban. Lewati saat debit naik.'],
+      ['pemandian-selokambang','Selokambang','Menjelang siang · mobil 10–25 menit lewat akses desa · 60–90 menit termasuk berganti pakaian. Cek tiket anak dan area dangkal. Kembali ke kota dalam 20–35 menit.']
+    ]
+  },
+  {
+    id:'E', name:'Desa Candipuro', color:'#885600', points:[[150,355],[91,329],[66,267]],
+    plan:'6–8 jam pulang pergi dari Lumajang untuk melihat desa, sawah dan sumber air. Hubungi pendamping setempat untuk akses sawah sebelum menentukan jam jemput. Batalkan bila ada pembatasan Semeru.',
+    stops:[
+      ['tirtowono','Tirtowono','Pagi · mobil 45–75 menit ke Jarit · 30–45 menit. Cek harga masuk meski hanya singgah di kompleks pemandian.'],
+      ['candi-gedung-putri','Candi Gedung Putri','Menjelang siang · mobil 20–40 menit ke Kloposawit ditambah jalan kaki 10–20 menit · 30–45 menit. Ikuti izin pemilik lahan dan tanyakan biaya jasa warga. Jangan melintasi tanaman.'],
+      ['tirtosari-view','Tirtosari View','Siang · kembali ke mobil 10–20 menit lalu berkendara 25–45 menit ke Penanggal · 45–75 menit. Nikmati rumpun bambu dan cek biaya kolam di loket. Sisakan 60–90 menit untuk pulang.']
+    ]
+  }
+];
+---
+<div class="atlas">
+  <h2 class="display">Satu hari, satu rute</h2>
+  <p>Utara di atas. Garis putus-putus menunjukkan urutan, bukan jalan atau skala jarak. A3 dan D1 sama-sama di Alun-Alun. Simbol desa dan panorama dipisah agar terbaca.</p>
+  <div class="key">
+    <svg viewBox="0 0 280 464" width="280" height="464" role="img" aria-label="Peta skematis Lumajang. Danau di utara, kota di timur, Candipuro di barat daya kota dan Tumpak Sewu lebih jauh ke barat daya.">
+      <rect width="280" height="464" rx="18" fill="#e3ebdc"/>
+      <g fill="none" stroke="#c6d7bf" stroke-width="2">
+        {[0,12,24,36,48].map(n=><path transform={'translate(0 '+n+')'} d="M0 128 Q47 75 98 104 T280 116 M0 292 Q40 211 111 234 T280 192 M0 378 Q72 288 165 340 T280 353"/>)}
+      </g>
+      <path d="M28 36V15L21 26H35L28 15" stroke="#183f30" fill="#183f30"/>
+      <path d="M6 206L48 139L92 206Z" fill="#b1c7ab"/>
+      <path d="M33 163L48 139L62 160L50 155L43 164Z" fill="#fffdf1"/>
+      <g stroke="#81bcc2" fill="none" stroke-width="5" stroke-linecap="round">
+        <path d="M185 24q12 -10 22 0t12 0 M183 72q12 -10 22 0t12 0 M171 119q12 -10 22 0t12 0"/>
+        <path d="M83 422q12 -8 24 0t24 0 M83 433q12 -8 24 0t24 0"/>
+      </g>
+      <g fill="#183f30" font-size="15" font-weight="700">
+        <text x="44" y="31">Utara</text><text x="94" y="76">Klakah</text>
+        <text x="20" y="199">Semeru</text><text x="112" y="229">Lumajang</text>
+        <text x="12" y="239">Candipuro</text><text x="117" y="406">Pronojiwo</text>
+      </g>
+      {routes.map(r=><g>
+        <polyline points={r.points.map(p=>p.join(',')).join(' ')} stroke={r.color} stroke-width="4" stroke-dasharray="6 4" fill="none"/>
+        {r.points.map(([x,y],i)=><g><circle cx={x} cy={y} r="17" fill={r.color}/><text x={x} y={y+5} text-anchor="middle" fill="white" font-size="15" font-weight="700">{r.id}{i+1}</text></g>)}
+      </g>)}
+    </svg>
+    <nav aria-label="Legenda rute">{routes.map(r=><a href={'#rute-'+r.id} style={{color:r.color}}>{r.id} · {r.name}</a>)}</nav>
+  </div>
+  <aside><strong>Sebelum menuju air terjun</strong>
+    <p>Cek <a href="https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.08.02">prakiraan BMKG Pronojiwo</a> dan <a href="https://magma.esdm.go.id/">peringatan Semeru</a> pagi itu. Patuhi penutupan jalan, zona larangan dan arahan petugas, termasuk di alur sungai yang berisiko lahar.</p>
+    <p><a href="https://portalberita.lumajangkab.go.id/main/baca/aXKJfpFy">Pengaturan tangga oleh Pemkab</a> memisahkan arus naik dan turun. Pastikan status panorama dan lembah secara terpisah di pos. Tidak ada jaminan lintasan aman. Jangan bawa anak turun ke lembah. Saat hujan deras di hulu, petir, batu berjatuhan atau air naik, jauhi tebing dan sungai, ikuti petugas ke tempat aman dan hentikan perjalanan.</p>
+  </aside>
+  <p>Waktu berikut adalah perkiraan untuk menyusun jadwal, termasuk jeda makan dan parkir dalam total harian. Cek ulang waktu tempuh dari pintu masuk sebenarnya bersama pengemudi. Bila terlambat, coret titik terakhir.</p>
+  {routes.map(r=><section id={'rute-'+r.id} tabindex="-1" style={{'--route':r.color}}>
+    <h2 class="display">{r.id} · {r.name}</h2><p>{r.plan}</p>
+    <ol>{r.stops.map(([slug,name,note],i)=><li><a href={'/'+slug+'/'}>{r.id}{i+1} · {name}</a><p>{note}</p></li>)}</ol>
+  </section>)}
+  <h2 class="display">Bekal perjalanan</h2>
+  <p>Pilih pagi hari kerja untuk menghindari rombongan. Pada musim hujan, cek <a href="/cuaca/">cuaca setempat</a> lagi sebelum pindah lokasi. Simpan peta, nomor sopir, salinan paspor, izin tinggal dan polis asuransi secara luring. Cek syarat visa sesuai kewarganegaraan.</p>
+  <p>Bawa rupiah pecahan kecil untuk loket desa dan pastikan kartu diterima sebelum membayar. Siapkan SIM data, pengisi daya dan adaptor tipe C/F. Berpakaian sopan, minta izin sebelum memotret warga dan sepakati ongkos di muka. Tip sukarela. Jaga barang saat parkir. Untuk bantuan polisi, hubungi <a href="https://www.polri.go.id/kontak/call-center-110">Polri 110</a>.</p>
+</div>
+<style>
+  .atlas{line-height:1.75;overflow-wrap:anywhere}
+  h2{font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.15}
+  p{margin:.8rem 0}
+  .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem;align-items:center;margin:1.6rem 0}
+  svg{width:100%;max-width:360px;height:auto;margin:auto}
+  a{text-decoration:underline;font-weight:700}
+  a:focus-visible,section:focus-visible{outline:3px solid #145782;outline-offset:3px}
+  nav a,li a{display:flex;align-items:center;min-height:52px;padding:.55rem 0}
+  nav a{border-bottom:2px dashed}
+  aside{background:#dfe8db;padding:1rem;border-radius:1rem}
+  section{margin:3rem 0;border-top:4px dashed var(--route);padding-top:1.4rem;scroll-margin-top:1rem}
+  section h2,li a{color:var(--route)}
+  li{border-top:1px solid #c2ccc1;padding:.4rem 0}
+  li p{margin-top:0}
+</style>
+

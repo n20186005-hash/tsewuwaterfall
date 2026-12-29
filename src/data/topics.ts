@@ -61,6 +61,23 @@ export const TOPIC_GROUP_LABELS: Record<TopicGroup, string> = {
 
 export const TOPICS: Topic[] = [
   ...newAttractionTopics,
+  {
+    slug: 'lumajang-travel-map',
+    group: 'rencana',
+    title: 'Peta Tumpak Sewu dan Lumajang dalam 5 Rute',
+    description: 'Pilih satu dari lima rute Lumajang. Bandingkan waktu ke panorama Tumpak Sewu, tiga danau, situs sejarah, wisata keluarga dan desa.',
+    h1: 'Peta Tumpak Sewu dan Lumajang dalam 5 Rute',
+    lead: 'Untuk melihat tirai air dari atas, pilih B dan bermalam di Pronojiwo. Dari kota, pilih A untuk sejarah atau D bersama anak. Sisihkan hari lain untuk tiga danau di utara (C) atau sawah Candipuro (E).',
+    updated: '29 Desember 2026',
+    sections: [],
+    faqs: [
+      { q: 'Cukupkah setengah hari di Tumpak Sewu?', a: 'Dari Sidomulyo, cukup untuk singgah di desa dan melihat panorama atas bila dibuka. Lewati Sumber Telu jika harus mengejar kendaraan pulang.' },
+      { q: 'Apakah tiket panorama mencakup jalur bawah?', a: 'Jangan menganggapnya satu paket. Tanyakan cakupan tiket dan izin setiap jalur di loket. Jalur bawah bisa ditutup meski panorama menerima pengunjung.' },
+      { q: 'Bisa berangkat tanpa mobil sendiri?', a: 'Bisa dengan mengatur kendaraan lokal pulang pergi. Sepakati waktu tunggu dan titik jemput di tiap desa sebelum berangkat. Jangan mengandalkan pesanan mendadak dari tepi danau.' },
+      { q: 'Ke mana bersama anak saat hujan?', a: 'Jika perjalanan kota masih memungkinkan, cek apakah Museum Daerah menerima kunjungan. Batalkan kolam saat petir dan jangan membawa anak turun ke lembah.' }
+    ],
+    related: ['panorama-vs-lembah', 'saat-hujan', 'akses-anak-lansia', 'dari-lumajang']
+  },
   // ---------- A. Akses & Rute ----------
   {
     slug: 'perbedaan-pintu-lumajang-malang',

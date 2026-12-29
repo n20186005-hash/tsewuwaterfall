@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import LumajangMap from './LumajangMap.astro';
 import Logo from './Logo.astro';
 import { attractions, attractionMap } from '../data/attractions';
 import { mapsReviews, mapsReviewDate, mapsReviewDateLabel } from '../data/attraction-reviews';
@@ -105,6 +106,7 @@ const webPage = {
 
     <article class="section-shell max-w-3xl py-14 md:py-20">
       <div class="space-y-12">
+        {topic.slug === 'lumajang-travel-map' && <LumajangMap />}
         {planning && attraction && (
           <section>
             <h2 class="display text-3xl text-[#0b2820] md:text-4xl">Jelajahi {attraction.name}</h2>
